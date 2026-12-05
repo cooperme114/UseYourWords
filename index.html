@@ -2,7 +2,7 @@
 import {initializeApp} from 'https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js';
 import {getAuth,signInAnonymously} from 'https://www.gstatic.com/firebasejs/12.6.0/firebase-auth.js';
 import {getDatabase,ref,set,get,onValue,runTransaction} from 'https://www.gstatic.com/firebasejs/12.6.0/firebase-database.js';
-const config={apiKey:"AIzaSyCeIdoaZQQZMtl5Q0sfPJGxL_pmvGACg4",authDomain:"useyourwords-599f8.firebaseapp.com",projectId:"useyourwords-599f8",databaseURL:"https://useyourwords-599f8-default-rtdb.firebaseio.com",appId:"1:1082431753693:web:762f6200e04bf91ec73a34"};
+const config={apiKey:"AIzaSyCeIdoaZQQZMtl5Q0sfPJGgX_lpmvGACg4",authDomain:"useyourwords-599f8.firebaseapp.com",projectId:"useyourwords-599f8",databaseURL:"https://useyourwords-599f8-default-rtdb.firebaseio.com",appId:"1:1082431753693:web:762f6200e04bf91ec73a34"};
 const app=initializeApp(config),auth=getAuth(app),db=getDatabase(app);
 const $=id=>document.getElementById(id),el=(tag,t)=>{let e=document.createElement(tag);e.textContent=t;return e};
 let uid,room='',hosting=false,state={},players={},answers={},votes={},unsubs=[],roundSubs=[],activeRound='',shown='',submitted='',voted='',busy=false,deck=[],authors={},scores={};
